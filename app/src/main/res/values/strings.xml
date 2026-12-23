@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Ankit Studio</string>
+    <string name="loading_experience">Loading experience</string>
+    <string name="menu_open_desc">Open navigation menu</string>
+    <string name="menu_close_desc">Close navigation menu</string>
+    <string name="nav_about">About</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_work">Work</string>
+    <string name="nav_github">GitHub</string>
+    <string name="nav_contact">Contact</string>
+    <string name="nav_customize">Customize</string>
+    <string name="cta_view_work">View work</string>
+    <string name="cta_get_in_touch">Get in touch</string>
+    <string name="cta_send_email">Send email</string>
+    <string name="cta_copy_email">Copy email</string>
+    <string name="cta_back_to_top">Back to top</string>
+    <string name="email_copied">Email copied to clipboard</string>
+    <string name="scroll_to_explore">SCROLL TO EXPLORE • SCROLL TO EXPLORE • </string>
+    <string name="section_about_label">ABOUT</string>
+    <string name="section_services_label">SERVICES</string>
+    <string name="section_work_label">SELECTED WORK</string>
+    <string name="section_github_label">CODE &amp; ACTIVITY</string>
+    <string name="section_contact_label">CONTACT</string>
+    <string name="graph_less">Less</string>
+    <string name="graph_more">More</string>
+    <string name="graph_placeholder_note">Illustrative contribution wave — tap any square to inspect activity. Replace with your real GitHub feed anytime.</string>
+    <string name="stack_label">CORE STACK</string>
+    <string name="sheet_close">Close</string>
+    <string name="customize_title">Customize Portfolio</string>
+    <string name="customize_subtitle">Live-edit placeholder identity, copy, and accent palette. Saved locally on device.</string>
+    <string name="customize_reset">Reset defaults</string>
+    <string name="customize_save">Apply changes</string>
+</resources>

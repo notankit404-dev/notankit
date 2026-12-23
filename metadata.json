@@ -1,0 +1,6 @@
+{
+  "name": "Ankit Studio",
+  "description": "Minimal dark developer & designer portfolio showcase with kinetic motion, interactive contribution graph, and live customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
